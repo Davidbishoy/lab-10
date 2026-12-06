@@ -1,0 +1,62 @@
+body {
+  font-family: sans-serif;
+  width: 360px;
+  margin: 20px auto;
+}
+
+#board {
+  padding: 16px;
+  border-radius: 12px;
+  border: 2px solid #ff5a00;
+}
+
+p {
+  font-size: 20px;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+button {
+  flex: 1;
+  border: none;
+  border-radius: 8px;
+  background: #ff5a00;
+  color: #ffffff;
+  padding: 8px 12px;
+}
+
+#close-btn {
+  width: 100%;
+  background: #475569;
+}
+
+.closed {
+  background: #e2e8f0;
+  color: #64748b;
+}
+
+.closed h2::after {
+  content: " (closed)";
+}
+
+#special-btn {
+  width: 100%;
+  margin: 16px 0 12px;
+}
+
+#special-img {
+  width: 120px;
+  border-radius: 8px;
+}
+
+#special-img:not([src]) {
+  display: none;
+}
+
+#special-name {
+  font-weight: bold;
+}
